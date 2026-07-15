@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Lubrificantes",
+  "description": "Gerenciador de estoque de lubrificantes para duas unidades com alertas de reposição, relatórios e painel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
